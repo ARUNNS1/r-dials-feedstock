@@ -3,7 +3,7 @@
 
 package:
   name: r-dials
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 34800d5b4b20048e5e3574d64b093b30ce1c8f4e6ad282e6a1328c5d74e67162
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
